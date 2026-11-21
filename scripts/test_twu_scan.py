@@ -465,6 +465,9 @@ class PinnedFixtures(Base):
 class RealRules(unittest.TestCase):
     """Executes live scans using real system binaries and repository YARA rules when available."""
 
+    _clam_checked = False
+    _clam_skip_reason = None
+
     def setUp(self):
         """Verify availability of native yara, clamscan, and signature database."""
         ## Real-engine tests: skipped unless both engines and a signature DB exist.
@@ -473,12 +476,21 @@ class RealRules(unittest.TestCase):
             self.skipTest("yara or clamscan not installed")
         if not ts.signature_info(ts.default_db_dir())["present"]:
             self.skipTest("ClamAV signatures not installed / present on this host")
-        ## Verify ClamAV database is valid and readable without errors
-        db_dir = ts.default_db_dir()
-        ## Probe a scan of /dev/null: exit 0/1 means the DB loads, anything else means unusable.
-        chk = subprocess.run([self.tools["clamscan"], "--database=" + str(db_dir), "/dev/null"], capture_output=True)
-        if chk.returncode not in (0, 1):
-            self.skipTest("ClamAV database not fully initialized (%s)" % chk.stderr.decode().strip()[:80])
+        ## Verify ClamAV database is valid and readable without errors (cached once)
+        if not RealRules._clam_checked:
+            db_dir = ts.default_db_dir()
+            with tempfile.NamedTemporaryFile() as tf:
+                try:
+                    chk = subprocess.run([self.tools["clamscan"], "--database=" + str(db_dir), tf.name], capture_output=True, timeout=15)
+                    if chk.returncode not in (0, 1):
+                        RealRules._clam_skip_reason = "ClamAV database not fully initialized (%s)" % chk.stderr.decode().strip()[:80]
+                except Exception as ex:
+                    RealRules._clam_skip_reason = f"ClamAV check failed: {ex}"
+            RealRules._clam_checked = True
+
+        if RealRules._clam_skip_reason:
+            self.skipTest(RealRules._clam_skip_reason)
+
         self.td = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, self.td, True)
 
