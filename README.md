@@ -149,7 +149,9 @@ python3 -m unittest scripts/test_twu_scan.py scripts/test_twu_yara_vet.py script
 
 ## Engineering Standards & Magi Bible
 
-This project strictly adheres to the **[Magi Bible AI Coding Foundations](MAGI_BIBLE.md)**:
+This project strictly adheres to the **[Magi Bible: Engineering Foundations & Safety Standards for AI Coding](MAGI_BIBLE.md)** and **[MAGI_LOOK_HERE.md](MAGI_LOOK_HERE.md)**:
+* **[MAGI_LOOK_HERE.md](MAGI_LOOK_HERE.md)**: Universal contributor & AI agent onboarding guide, visual walkthrough requirements, zero-PII validation rules.
+* **[MAGI_BIBLE.md](MAGI_BIBLE.md)**: Core engineering foundations, multi-seat governance, and verification checklists.
 * **Rule 16 Comment Density ($\ge 25\%$):** Every module contains comprehensive structural headers and educational comments explaining rationale, side effects, and fail-closed invariants.
 * **Fail-Closed Security Design:** Missing engines or unreadable files report `COULD-NOT-SCAN` with non-zero exit codes rather than falsely reporting clean status.
 * **Deterministic Verification:** Zero reliance on unpinned external network dependencies during offline evaluation.
