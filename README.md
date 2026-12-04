@@ -1,15 +1,46 @@
 # YARA Threat Defense Engine 🛡️
 
+[![CI](https://github.com/Ethan-da-Tech-Wizard/yara-threat-defense-engine/actions/workflows/yara-ci.yml/badge.svg)](https://github.com/Ethan-da-Tech-Wizard/yara-threat-defense-engine/actions/workflows/yara-ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Dependencies: Offline-First | Python + YARA](https://img.shields.io/badge/Dependencies-Offline--First%20%7C%20Python%20%2B%20YARA-brightgreen.svg)](pyproject.toml)
+[![AI Safety: GGUF Model Header Scanner](https://img.shields.io/badge/AI%20Safety-GGUF%20Model%20Header%20Scanner-purple.svg)](#why-use-this-plain-english)
+[![Python: 3.10--3.13](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-brightgreen.svg)](https://docs.python.org/3/)
+[![Rule 16 Compliant](https://img.shields.io/badge/Comment_Density-%E2%89%A525%25-gold.svg)](MAGI_BIBLE.md)
+[![Magi Bible Verified](https://img.shields.io/badge/Magi_Bible-Verified-purple.svg)](MAGI_BIBLE.md)
+
 A high-assurance, offline-first threat scanning engine combining curated Ahead-of-Time (AOT) YARA rule compilation with ClamAV antivirus verification, event debouncing, and cryptographic forensic receipts.
 
 > *"I have a passion for coding with the help of AI to solve problems and to create things for fun because I can. To make that work at scale, AI agents need solid engineering foundations, deep documentation, and rigorous boundaries."*  
 > — **Ethan (TWU LLC)**
 
-[![CI](https://github.com/Ethan-da-Tech-Wizard/yara-threat-defense-engine/actions/workflows/yara-ci.yml/badge.svg)](https://github.com/Ethan-da-Tech-Wizard/yara-threat-defense-engine/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python: 3.10--3.13](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-brightgreen.svg)](https://docs.python.org/3/)
-[![Rule 16 Compliant](https://img.shields.io/badge/Comment_Density-%E2%89%A525%25-gold.svg)](MAGI_BIBLE.md)
-[![Magi Bible Verified](https://img.shields.io/badge/Magi_Bible-Verified-purple.svg)](MAGI_BIBLE.md)
+---
+
+## Why Use This? (Plain English)
+
+* **Inspect Downloads & Local AI Models Offline:** Scans incoming files, USB drives, and local `.gguf` AI model files (including GGUF header verification) completely offline before you open or load them.
+* **Dual-Engine Safety Sandbox:** Combines **ClamAV** antivirus signatures with Ahead-of-Time compiled **YARA** rules inside a non-executable staging sandbox so untrusted files can never run during inspection.
+* **Zero Cloud Uploads or Telemetry:** Runs 100% locally with zero third-party Python `pip` dependencies, producing tamper-evident SHA-256 JSON forensic receipts and strict fail-closed exit codes.
+
+---
+
+## 30-Second Quickstart
+
+```sh
+# 1. Clone the repository
+git clone https://github.com/Ethan-da-Tech-Wizard/yara-threat-defense-engine.git
+cd yara-threat-defense-engine
+
+# 2. Run the full verification & test suite via the launcher
+./launch.sh test
+
+# 3. Run an instant demo scan of the local scripts directory
+./launch.sh
+
+# 4. Scan any file, download folder, or .gguf model with JSON output
+./launch.sh scan /path/to/target --json
+```
+
+> **Note:** For live signature matching, install `yara` and `clamav` via your OS package manager (see [Requirements](#requirements) below). Missing engines fail closed (`COULD-NOT-SCAN`) rather than reporting a false clean result.
 
 ---
 
