@@ -1,3 +1,5 @@
+![yara-threat-defense-engine](assets/hero-banner.svg)
+
 # YARA Threat Defense Engine 🛡️
 
 [![CI](https://github.com/Ethan-da-Tech-Wizard/yara-threat-defense-engine/actions/workflows/yara-ci.yml/badge.svg)](https://github.com/Ethan-da-Tech-Wizard/yara-threat-defense-engine/actions/workflows/yara-ci.yml)

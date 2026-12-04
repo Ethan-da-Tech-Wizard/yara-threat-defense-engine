@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="yara-threat-defense-engine: Offline Dual-Engine Malware and GGUF AI Model Scanner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#0f1326"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow-right" cx="84%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.2"/>
+      <stop offset="60%" stop-color="#22d3ee" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b1020" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.35"/>
+    </pattern>
+    <linearGradient id="shield-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="scan-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Container -->
+  <rect x="2" y="2" width="1196" height="276" rx="16" fill="url(#bg-grad)"/>
+  <rect x="2" y="2" width="1196" height="276" rx="16" fill="url(#grid-dots)"/>
+  <rect x="2" y="2" width="1196" height="276" rx="16" fill="url(#glow-right)"/>
+
+  <!-- Neon Accent Border -->
+  <rect x="2" y="2" width="1196" height="276" rx="16" fill="none" stroke="url(#border-grad)" stroke-width="2"/>
+  <rect x="10" y="10" width="1180" height="260" rx="11" fill="none" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Left Vertical Accent Bar -->
+  <rect x="38" y="54" width="4" height="172" rx="2" fill="url(#accent-bar)"/>
+
+  <!-- Eyebrow Label -->
+  <text x="64" y="72" fill="#c084fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">HIGH-ASSURANCE THREAT DEFENSE // AI SAFETY</text>
+
+  <!-- Main Title -->
+  <text x="64" y="128" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">yara-threat-defense-engine</text>
+
+  <!-- Tagline -->
+  <text x="64" y="168" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Offline Dual-Engine Malware &amp; GGUF AI Model Scanner</text>
+
+  <!-- Feature Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
+    <!-- Pill 1: ClamAV + AOT YARA -->
+    <rect x="64" y="198" width="170" height="32" rx="16" fill="#0f172a" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="149" y="218" fill="#e2e8f0" text-anchor="middle">ClamAV + AOT YARA</text>
+
+    <!-- Pill 2: GGUF Validator -->
+    <rect x="246" y="198" width="146" height="32" rx="16" fill="#0f172a" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="319" y="218" fill="#e2e8f0" text-anchor="middle">GGUF Validator</text>
+
+    <!-- Pill 3: 100% Offline -->
+    <rect x="404" y="198" width="130" height="32" rx="16" fill="#0f172a" fill-opacity="0.9" stroke="#334155" stroke-width="1.2"/>
+    <text x="469" y="218" fill="#e2e8f0" text-anchor="middle">100% Offline</text>
+
+    <!-- Pill 4: v1.0.0 -->
+    <rect x="546" y="198" width="84" height="32" rx="16" fill="#a855f7" fill-opacity="0.18" stroke="#c084fc" stroke-width="1.2"/>
+    <text x="588" y="218" fill="#e9d5ff" text-anchor="middle">v1.0.0</text>
+  </g>
+
+  <!-- Right-Side Vector Graphic: Dual-Engine Security Shield & Reticle -->
+  <g transform="translate(874, 34)">
+    <!-- Subtle Radar Rings -->
+    <circle cx="124" cy="106" r="90" fill="none" stroke="#a855f7" stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <circle cx="124" cy="106" r="64" fill="none" stroke="#22d3ee" stroke-opacity="0.2" stroke-width="1"/>
+
+    <!-- Crosshair Ticks -->
+    <line x1="124" y1="8" x2="124" y2="24" stroke="#c084fc" stroke-width="1.6" opacity="0.7"/>
+    <line x1="124" y1="188" x2="124" y2="204" stroke="#c084fc" stroke-width="1.6" opacity="0.7"/>
+    <line x1="26" y1="106" x2="42" y2="106" stroke="#22d3ee" stroke-width="1.6" opacity="0.7"/>
+    <line x1="206" y1="106" x2="222" y2="106" stroke="#22d3ee" stroke-width="1.6" opacity="0.7"/>
+
+    <!-- Outer Shield -->
+    <path d="M 124 30 L 188 54 L 188 106 C 188 148 159 175 124 188 C 89 175 60 148 60 106 L 60 54 Z" fill="#090d1a" stroke="url(#shield-stroke)" stroke-width="2.4" stroke-linejoin="round"/>
+
+    <!-- Inner Shield Contour -->
+    <path d="M 124 44 L 174 63 L 174 105 C 174 139 151 162 124 173 C 97 162 74 139 74 105 L 74 63 Z" fill="#111a2e" fill-opacity="0.7" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+
+    <!-- Horizontal Scanner Laser Beam -->
+    <rect x="64" y="104" width="120" height="3" rx="1.5" fill="url(#scan-beam)"/>
+
+    <!-- Checkmark / Verification Core -->
+    <path d="M 102 108 L 117 123 L 148 90" fill="none" stroke="#22d3ee" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Dual-Engine Indicator Dots -->
+    <circle cx="110" cy="72" r="3" fill="#c084fc"/>
+    <circle cx="124" cy="72" r="3" fill="#22d3ee"/>
+    <circle cx="138" cy="72" r="3" fill="#c084fc"/>
+  </g>
+</svg>
