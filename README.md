@@ -7,8 +7,6 @@
 [![Dependencies: Offline-First | Python + YARA](https://img.shields.io/badge/Dependencies-Offline--First%20%7C%20Python%20%2B%20YARA-brightgreen.svg)](pyproject.toml)
 [![AI Safety: GGUF Model Header Scanner](https://img.shields.io/badge/AI%20Safety-GGUF%20Model%20Header%20Scanner-purple.svg)](#why-use-this-plain-english)
 [![Python: 3.10--3.13](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-brightgreen.svg)](https://docs.python.org/3/)
-[![Rule 16 Compliant](https://img.shields.io/badge/Comment_Density-%E2%89%A525%25-gold.svg)](MAGI_BIBLE.md)
-[![Magi Bible Verified](https://img.shields.io/badge/Magi_Bible-Verified-purple.svg)](MAGI_BIBLE.md)
 
 A high-assurance, offline-first threat scanning engine combining curated Ahead-of-Time (AOT) YARA rule compilation with ClamAV antivirus verification, event debouncing, and cryptographic forensic receipts.
 
@@ -43,6 +41,12 @@ cd yara-threat-defense-engine
 ```
 
 > **Note:** For live signature matching, install `yara` and `clamav` via your OS package manager (see [Requirements](#requirements) below). Missing engines fail closed (`COULD-NOT-SCAN`) rather than reporting a false clean result.
+
+---
+
+## Live Execution Proof (Real Run)
+
+![Real live terminal run of yara-threat-defense-engine](assets/live-run-screenshot.png)
 
 ---
 
