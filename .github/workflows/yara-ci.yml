@@ -49,7 +49,7 @@ jobs:
       ## Step 1: Check out repository workspace source tree
       ## -----------------------------------------------------------------------
       - name: Checkout repository code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       ## -----------------------------------------------------------------------
       ## Step 2: Provision target Python runtime environment
