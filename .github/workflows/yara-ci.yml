@@ -55,7 +55,7 @@ jobs:
       ## Step 2: Provision target Python runtime environment
       ## -----------------------------------------------------------------------
       - name: Set up Python ${{ matrix.python-version }}
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
 
